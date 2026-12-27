@@ -184,6 +184,12 @@
         "on": "Aktibatuta",
         "off": "Desaktibatuta"
       }
+    },
+    "check_lamp_effect": {
+      "options": {
+        "on": "Aktibatuta",
+        "off": "Desaktibatuta"
+      }
     }
   },
   "config": {
@@ -421,6 +427,7 @@
             "day_level": "Eguneko intentsitatea",
             "profile": "Gelaren profila",
             "daylight_compensation": "Eguneko argiaren konpentsazioa",
+            "check_lamp_effect": "Egiaztatu lanparek eragina dutela",
             "fallback_stale_minutes": "Argi-sentsorea trabatutzat jotzeko denbora"
           },
           "data_description": {
@@ -446,6 +453,7 @@
             "day_level": "Aukerakoa. Etxeko eguneko intentsitatea ordezten du gela honetan. Utzi hutsik etxekoa erabiltzeko.",
             "profile": "Aukerakoa. Gela honek profil zirkadiano hau erabiltzen du, etxekoaren ordez. Hutsik: etxekoa.",
             "daylight_compensation": "Aukerakoa. Eguneko argiaren konpentsazioa aktibatzen edo desaktibatzen du gela honetan (gelaren argi-sentsore propioa behar du). Hutsik: etxeko ezarpena.",
+            "check_lamp_effect": "Lanpara batek piztuta dagoela adierazi arren gela argitzen ez badu, horren berri ematen du. Desaktibatu argi-sentsorea zaratatsua bada edo beste gela batean badago. Hutsik: aktibatuta, argi-sentsorea gelarena ez den beste eremu batean dagoenean izan ezik.",
             "fallback_stale_minutes": "Hutsik: etxeko balioa (ordezko argi-sentsoreak). Sentsorea trabatutzat hartzen da denbora-tarte horretan ez hark ez gailu bereko beste sentsore batek (presentzia, azken konexioa…) daturik bidali ez badu soilik. 0: inoiz ez da trabatutzat hartzen; sentsorea erabilgarri ez dagoenean soilik erabiltzen dira gelako ordezko sentsoreak. Argitasuna aldatzen denean soilik datuak bidaltzen dituzten presentzia-sentsoreetarako erabilgarria."
           }
         },
@@ -485,6 +493,7 @@
             "day_level": "Eguneko intentsitatea",
             "profile": "Gelaren profila",
             "daylight_compensation": "Eguneko argiaren konpentsazioa",
+            "check_lamp_effect": "Egiaztatu lanparek eragina dutela",
             "fallback_stale_minutes": "Argi-sentsorea trabatutzat jotzeko denbora"
           },
           "data_description": {
@@ -510,6 +519,7 @@
             "day_level": "Aukerakoa. Etxeko eguneko intentsitatea ordezten du gela honetan. Utzi hutsik etxekoa erabiltzeko.",
             "profile": "Aukerakoa. Gela honek profil zirkadiano hau erabiltzen du, etxekoaren ordez. Hutsik: etxekoa.",
             "daylight_compensation": "Aukerakoa. Eguneko argiaren konpentsazioa aktibatzen edo desaktibatzen du gela honetan (gelaren argi-sentsore propioa behar du). Hutsik: etxeko ezarpena.",
+            "check_lamp_effect": "Lanpara batek piztuta dagoela adierazi arren gela argitzen ez badu, horren berri ematen du. Desaktibatu argi-sentsorea zaratatsua bada edo beste gela batean badago. Hutsik: aktibatuta, argi-sentsorea gelarena ez den beste eremu batean dagoenean izan ezik.",
             "fallback_stale_minutes": "Hutsik: etxeko balioa (ordezko argi-sentsoreak). Sentsorea trabatutzat hartzen da denbora-tarte horretan ez hark ez gailu bereko beste sentsore batek (presentzia, azken konexioa…) daturik bidali ez badu soilik. 0: inoiz ez da trabatutzat hartzen; sentsorea erabilgarri ez dagoenean soilik erabiltzen dira gelako ordezko sentsoreak. Argitasuna aldatzen denean soilik datuak bidaltzen dituzten presentzia-sentsoreetarako erabilgarria."
           }
         },
@@ -800,8 +810,8 @@
       "description": "Oheratzeko orduaren {entity} entitatea ez da existitzen (edo jada ez da existitzen): oheratzeko ordu finkoa erabiltzen da. Aukeratu beste entitate bat integrazioaren aukeretan, edo hustu eremua."
     },
     "lamp_without_effect": {
-      "title": "Lanpara piztuta, eragin neurgarririk gabe, {room} gelan",
-      "description": "{lights} piztu ondoren, {room} gelako argi-sentsorearen neurketak {rise} lx egin du gora, espero ziren {expected_rise} lx inguruen ordez. Lanpara batek piztuta dagoela adieraz dezake ilun jarraitu arren (LED zerrenda batzuen kontrolagailuek hala egiten dute trantsizioarekin piztean). Probatu «Piztu trantsiziorik gabe» lanpara-ezarpena edo hasierako maila bat. Abisu hau espero den igoera gertatzen den hurrengo piztean desagertuko da."
+      "title": "{room}: lanpara piztuta, eragin neurgarririk gabe",
+      "description": "Bi pizketaren ondoren, {lamps} lanparek neurtutako argia {rise} lx bakarrik igo dute, espero ziren {expected} lx-en ordez (erreferentzia {before} lx, irakurketa {after} lx). Egiaztatu lanpara, edo sentsorea, bat-bateko gorakadak erakusten baditu; egiaztapena gelaren ezarpenetan desaktiba daiteke."
     },
     "light_without_lamp": {
       "title": "Argia neurtu da, {room} gelako lanpara guztiak itzalita egon arren",
